@@ -12,11 +12,7 @@ __pycache__/
 dataset/
 datasets/
 
-# Model files (large files)
-*.h5
-*.keras
-*.pt
-*.pth
+
 
 # Logs
 runs/
